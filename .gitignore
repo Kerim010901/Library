@@ -1,0 +1,3 @@
+# Reader accounts and their data (created by server.cjs at runtime)
+data/
+node_modules/
